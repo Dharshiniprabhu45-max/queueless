@@ -1,0 +1,774 @@
+
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f7ff;
+  color: #25213a;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: #ffffff;
+}
+
+nav h2 {
+  color: #7654d6;
+  font-size: 28px;
+}
+
+nav div {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #e9ddff, #f7eaff);
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #5835a5;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hero-buttons a {
+  text-decoration: none;
+  padding: 13px 28px;
+  border-radius: 8px;
+  background-color: #7654d6;
+  color: white;
+  font-weight: bold;
+}
+
+.hero-buttons a:hover {
+  background-color: #5835a5;
+}
+
+/* Features Section */
+.features {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.features h2,
+.how-it-works h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+  color: #5835a5;
+}
+
+.feature-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background-color: white;
+  padding: 30px;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card h3 {
+  color: #7654d6;
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  line-height: 1.6;
+}
+
+/* How It Works */
+.how-it-works {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #eee8ff;
+}
+
+.how-it-works p {
+  margin: 15px 0;
+  font-size: 17px;
+}
+
+/* Footer */
+footer {
+  background-color: #25213a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  line-height: 1.8;
+}
+
+/* Login Page */
+
+.login-page {
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #eee5ff, #f9efff);
+}
+
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-container h1 {
+  color: #5835a5;
+  margin-bottom: 12px;
+}
+
+.login-container > p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #7654d6;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background-color: #7654d6;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #5835a5;
+}
+
+.login-container .register-link {
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.register-link a {
+  color: #7654d6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Registration Page */
+
+.register-page {
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #eee5ff, #f9efff);
+}
+
+.register-container {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.register-container h1 {
+  color: #5835a5;
+  margin-bottom: 12px;
+}
+
+.register-container > p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.register-container .form-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.register-container .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.register-container .form-group input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+}
+
+.register-container .form-group input:focus {
+  border-color: #7654d6;
+}
+
+.register-container button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background-color: #7654d6;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-container button:hover {
+  background-color: #5835a5;
+}
+
+.register-container .login-link {
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #7654d6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Customer Dashboard */
+
+.customer-dashboard {
+  min-height: 75vh;
+  padding: 50px 8%;
+}
+
+.dashboard-header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #e9ddff, #f7eaff);
+  border-radius: 15px;
+  margin-bottom: 45px;
+}
+
+.dashboard-header h1 {
+  color: #5835a5;
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.dashboard-header p {
+  color: #555;
+  font-size: 17px;
+}
+
+.dashboard-services {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.dashboard-services h2,
+.dashboard-actions h2 {
+  color: #5835a5;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.service-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  width: 240px;
+  padding: 30px 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h3 {
+  color: #7654d6;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.service-card a,
+.dashboard-actions a {
+  display: inline-block;
+  padding: 11px 20px;
+  background-color: #7654d6;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.service-card a:hover,
+.dashboard-actions a:hover {
+  background-color: #5835a5;
+}
+
+.dashboard-actions {
+  text-align: center;
+  padding: 30px;
+  background-color: #eee8ff;
+  border-radius: 12px;
+}
+
+.dashboard-actions a {
+  margin: 10px;
+}
+
+/* Admin Dashboard */
+
+.admin-dashboard {
+  min-height: 75vh;
+  padding: 50px 8%;
+}
+
+.admin-header {
+  text-align: center;
+  padding: 45px 20px;
+  background: linear-gradient(135deg, #e9ddff, #f7eaff);
+  border-radius: 15px;
+  margin-bottom: 45px;
+}
+
+.admin-header h1 {
+  color: #5835a5;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.admin-header p {
+  color: #555;
+  font-size: 17px;
+}
+
+.admin-overview {
+  text-align: center;
+}
+
+.admin-overview h2 {
+  color: #5835a5;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.admin-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.admin-card {
+  width: 250px;
+  padding: 30px 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-card h3 {
+  color: #7654d6;
+  margin-bottom: 15px;
+}
+
+.admin-card p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.admin-card a,
+.admin-card button {
+  display: inline-block;
+  padding: 11px 18px;
+  background-color: #7654d6;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.admin-card a:hover,
+.admin-card button:hover {
+  background-color: #5835a5;
+}
+
+/* Booking Page */
+
+.booking-page {
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #eee5ff, #f9efff);
+}
+
+.booking-container {
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.booking-container h1 {
+  color: #5835a5;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.booking-container > p {
+  color: #666;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.booking-container .form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.booking-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.booking-container input,
+.booking-container select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  background-color: white;
+}
+
+.booking-container input:focus,
+.booking-container select:focus {
+  outline: none;
+  border-color: #7654d6;
+}
+
+.booking-container button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background-color: #7654d6;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.booking-container button:hover {
+  background-color: #5835a5;
+}
+
+/* Queue Status Page */
+
+.queue-status-page {
+  min-height: 75vh;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #eee5ff, #f9efff);
+}
+
+.queue-status-container {
+  max-width: 750px;
+  margin: auto;
+  text-align: center;
+}
+
+.queue-status-container > h1 {
+  color: #5835a5;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.queue-status-container > p {
+  color: #555;
+  margin-bottom: 35px;
+}
+
+.queue-card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.queue-card h2 {
+  color: #5835a5;
+  margin-bottom: 15px;
+}
+
+.token-number {
+  color: #7654d6;
+  font-size: 55px;
+  margin-bottom: 35px;
+}
+
+.queue-details {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.queue-details div {
+  min-width: 130px;
+  padding: 20px;
+  background-color: #f3edff;
+  border-radius: 10px;
+}
+
+.queue-details h3 {
+  color: #5835a5;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.queue-details p {
+  color: #7654d6;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.queue-message {
+  padding: 18px;
+  background-color: #e9ddff;
+  border-radius: 8px;
+  color: #5835a5;
+  font-weight: bold;
+}
+
+/* Not Found Page */
+
+.not-found-page {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #eee5ff, #f9efff);
+}
+
+.not-found-page h1 {
+  font-size: 90px;
+  color: #7654d6;
+  margin-bottom: 10px;
+}
+
+.not-found-page h2 {
+  color: #5835a5;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.not-found-page p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.not-found-page a {
+  padding: 13px 25px;
+  background-color: #7654d6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.not-found-page a:hover {
+  background-color: #5835a5;
+}
+
+/* Responsive Design */
+
+/* Tablets and smaller screens */
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  nav div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 65px 20px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .customer-dashboard,
+  .admin-dashboard {
+    padding: 30px 5%;
+  }
+
+  .service-container,
+  .admin-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card,
+  .admin-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .queue-details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .queue-details div {
+    width: 100%;
+  }
+
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+
+  nav h2 {
+    font-size: 24px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .features h2,
+  .how-it-works h2 {
+    font-size: 25px;
+  }
+
+  .login-container,
+  .register-container,
+  .booking-container,
+  .queue-card {
+    padding: 25px 18px;
+  }
+
+  .login-container h1,
+  .register-container h1,
+  .booking-container h1 {
+    font-size: 25px;
+  }
+
+  .token-number {
+    font-size: 42px;
+  }
+
+  .dashboard-header h1,
+  .admin-header h1 {
+    font-size: 27px;
+  }
+
+}
