@@ -771,4 +771,214 @@ footer {
     font-size: 27px;
   }
 
+/* =================================
+   HOME PAGE - DYNAMIC SERVICES
+================================= */
+
+.home-services {
+    padding: 60px 8%;
+    background: #f8f5ff;
+}
+
+.home-services .services-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.home-services .services-tag {
+    color: #8b5cf6;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.home-services .services-header h1 {
+    font-size: 36px;
+    color: #6236a5;
+    margin: 15px 0;
+}
+
+.home-services .services-header p {
+    color: #746786;
+    line-height: 1.7;
+}
+
+.home-services .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.home-services .service-card {
+    width: 100%;
+    max-width: none;
+    padding: 30px;
+    background: white;
+    border: 1px solid #eee5ff;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(80, 40, 130, 0.08);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.home-services .service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(100, 50, 160, 0.15);
+}
+
+.home-services .service-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.home-services .service-card h2 {
+    color: #382456;
+    margin-bottom: 12px;
+}
+
+.home-services .service-card p {
+    color: #81758f;
+    line-height: 1.6;
+    min-height: 70px;
+    margin-bottom: 10px;
+}
+
+.home-book-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #9b5de5, #7041c7);
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+.home-book-button:hover {
+    background: #5b2da8;
+}
+
+@media (max-width: 600px) {
+    .home-services {
+        padding: 40px 5%;
+    }
+
+    .home-services .services-header h1 {
+        font-size: 28px;
+    }
+}
+
+/* Queue Search Form */
+
+.queue-search-form {
+    display: flex;
+    gap: 12px;
+    max-width: 550px;
+    margin: 0 auto 30px;
+}
+
+.queue-search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #d8c9f5;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.queue-search-form input:focus {
+    outline: none;
+    border-color: #7654d6;
+}
+
+.queue-search-form button {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #7654d6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.queue-search-form button:hover {
+    background: #5835a5;
+}
+
+.queue-search-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.queue-error {
+    color: #dc2626;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+@media (max-width: 550px) {
+    .queue-search-form {
+        flex-direction: column;
+    }
+
+    .queue-search-form button {
+        width: 100%;
+    }
+}
+
+/* QueueLess Login Enhancements */
+
+.login-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 18px;
+  border-radius: 22px;
+  background: #eee7ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+}
+
+.login-error {
+  background: #ffe8e8;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.login-container button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.other-portals {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.other-portals a {
+  color: #7650c9;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.other-portals a:hover {
+  text-decoration: underline;
+}
+
+
+
+
 }
